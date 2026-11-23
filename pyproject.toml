@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shared-spatial-internal-state-dynamics"
+version = "0.1.0"
+description = "Coupled spatial--internal-state particle simulations"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24,<3",
+  "scipy>=1.10,<2",
+  "h5py>=3.8,<4"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
