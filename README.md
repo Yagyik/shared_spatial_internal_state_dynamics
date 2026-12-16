@@ -2,6 +2,13 @@
 
 Simulation code for particles evolving in physical space and along a continuous internal-state coordinate.
 
+## Manuscript
+
+Yagyik Goswami, *Collective spatial reorganization from arrest to peeling and migration through active dynamics in an internal-state coordinate*.
+
+- [Manuscript (PDF)](manuscript/manuscript.pdf)
+- [Supplementary Information (PDF)](manuscript/supplementary-information.pdf)
+
 ## Requirements
 
 - Python 3.10 or newer
